@@ -12,13 +12,19 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#f7efe2">
 <style>
-  html, body { margin: 0; height: 100%; background: #f7efe2; }
+  html, body { margin: 0; height: 100%; background: #f7efe2; font-family: sans-serif; }
+  body { display: grid; place-items: center; }
+  a { color: #c8693f; font-size: 18px; }
 </style>
-<script>
-  window.location.replace("COLE_A_URL_DO_APP_AQUI");
-</script>
 </head>
 <body>
-<noscript><a href="https://script.google.com/macros/s/AKfycbze-sP5tYMdLnnRMnCN27RZHW7IIFmCW8cDa1k0ieW3vCq48903AlAbZq6E4kkiQBUhwQ/exec">Abrir Mycelia Home</a></noscript>
+<a id="abrir" href="#">Abrir Mycelia Home</a>
+<script>
+  // COLE A URL DO APP (a que termina em /exec) ENTRE AS ASPAS:
+  var URL_APP = "https://script.google.com/macros/s/AKfycbze-sP5tYMdLnnRMnCN27RZHW7IIFmCW8cDa1k0ieW3vCq48903AlAbZq6E4kkiQBUhwQ/exec";
+
+  document.getElementById("abrir").href = URL_APP;
+  window.location.replace(URL_APP);
+</script>
 </body>
 </html>
